@@ -64,7 +64,7 @@ export default function Pendaftar() {
 
   const openWhatsApp = () => {
     const waLink =
-      "https://wa.me/6282232888136?text=Halo%20saya%20ingin%20bertanya%20tentang%20informasi%20acara";
+      "https://wa.me/6285175401710?text=Halo%20saya%20ingin%20bertanya%20tentang%20informasi%20acara";
     window.open(waLink, "_blank");
   };
 
@@ -77,11 +77,12 @@ export default function Pendaftar() {
             <div className="col-lg-12">
               <div className="mb-3">
                 <button type="button" className="btn btn-sm btn-success">
-                  COCONUT OPEN CLASS BATCH 8
+                  SEMINAR COCONUT
                 </button>
                 <h3 className="text-white">
                   <span className="display-4">
-                    Go REST, Go Fast: Membangun REST API dengan Golang
+                    Magic Behind 5G: Memahami Massive MIMO, Beamforming, dan
+                    mmWave untuk Optimasi Jaringan
                   </span>
                 </h3>
               </div>
@@ -238,7 +239,7 @@ export default function Pendaftar() {
                       <br />
                       <button type="button" className="btn btn-outline-default">
                         <i className="ni ni-calendar-grid-58 mr-2" />
-                        <b>Jumat, 17 Oktober 2025</b> 13:00 WITA - Selesai
+                        <b>Jumat, 24 Oktober 2025</b> 13:30 WITA - Selesai
                       </button>
                       <br />
                       <br />
@@ -249,7 +250,7 @@ export default function Pendaftar() {
                           style={{ cursor: "pointer" }}
                           onClick={openWhatsApp}
                         >
-                          Risky Akbar
+                          Bayin Ramadhan
                         </span>
                       </span>
                     </div>
@@ -257,28 +258,46 @@ export default function Pendaftar() {
 
                   {activeTab === "tatib" && (
                     <div>
-                      <h3 className="bold">TATA TERTIB KEGIATAN</h3>
-                      <p className="description">
-                        <b>1. </b>Hadir 5 menit sebelum kegiatan dimulai
-                        <br />
-                        <b>2. </b>Mengisi daftar hadir
-                        <br />
-                        <b>3. </b>Mengikuti acara pembukaan
-                        <br />
-                        <b>4. </b>Pakaian sopan dan rapi
-                        <br />
-                        <b>5. </b>Dilarang membawa senjata tajam / narkoba
-                        <br />
-                        <b>6. </b>Dilarang menggunakan HP selama materi
-                        <br />
-                        <b>7. </b>Dilarang ribut
-                        <br />
-                        <b>8. </b>Wajib memperhatikan materi
-                        <br />
-                        <b>9. </b>Buang sampah pada tempatnya
-                        <br />
-                        <b>10. </b>Ketentuan tambahan akan diinformasikan
-                      </p>
+                      <h3 className="font-weight-bold">TATA TERTIB SEMINAR</h3>
+                      <ol className="description pl-3">
+                        <li>
+                          Mengisi daftar hadir yang telah disediakan panitia.
+                        </li>
+                        <li>Menggunakan pakaian yang sopan dan rapi.</li>
+                        <li>
+                          Peserta berperilaku baik, menjaga ketertiban serta
+                          menjaga akhlaknya.
+                        </li>
+                        <li>
+                          Peserta dilarang membawa rokok, obat-obatan atau
+                          senjata tajam yang dapat membahayakan.
+                        </li>
+                        <li>
+                          Dilarang menggunakan HP selama materi sedang
+                          berlangsung.
+                        </li>
+                        <li>
+                          Peserta dilarang mengotori lingkungan sekitar/membuang
+                          sampah sembarangan.
+                        </li>
+                        <li>
+                          Peserta harus dapat menyimak dan menghargai pemateri
+                          yang sedang menjelaskan.
+                        </li>
+                        <li>
+                          Peserta dilarang untuk pergi dari area seminar,
+                          kecuali jika ingin ke kamar mandi bisa meminta izin
+                          terlebih dahulu.
+                        </li>
+                        <li>
+                          Peserta wajib mengikuti rangkaian acara dari awal
+                          sampai akhir.
+                        </li>
+                        <li>
+                          Peserta wajib mentaati seluruh tata tertib selama
+                          seminar berlangsung.
+                        </li>
+                      </ol>
                     </div>
                   )}
                 </div>

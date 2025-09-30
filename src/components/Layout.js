@@ -116,7 +116,7 @@ export default function Layout({ children }) {
           <div className="container">
             <div className="row row-grid align-items-center my-md">
               <div className="col-lg-6">
-                <h3 className="text-primary font-weight-light mb-2">COCONUT OPEN CLASS</h3>
+                <h3 className="text-primary font-weight-light mb-2">SEMINAR TEKNOLOGI</h3>
                 <h5 className="mb-0 font-weight-light">
                   <b>
                     <i>Mencerdaskan Kehidupan Bangsa</i>

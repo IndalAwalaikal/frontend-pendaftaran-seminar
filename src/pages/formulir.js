@@ -98,7 +98,7 @@ export default function Formulir() {
 
   const openWhatsApp = () => {
     const waLink =
-      "https://wa.me/6282232888136?text=Halo%20saya%20ingin%20bertanya%20tentang%20informasi%20acara";
+      "https://wa.me/6285175401710?text=Halo%20saya%20ingin%20bertanya%20tentang%20informasi%20acara";
     window.open(waLink, "_blank");
   };
 
@@ -120,11 +120,12 @@ export default function Formulir() {
                   data-container="body"
                   data-animation="true"
                 >
-                  COCONUT OPEN CLASS BATCH 8
+                  SEMINAR COCONUT
                 </button>
                 <h3 className="text-white">
                   <span className="text-white display-4">
-                    Go REST, Go Fast: Membangun REST API dengan Golang
+                    Magic Behind 5G: Memahami Massive MIMO, Beamforming, dan
+                    mmWave untuk Optimasi Jaringan
                   </span>
                 </h3>
               </div>
@@ -192,64 +193,54 @@ export default function Formulir() {
                       <dl className="description-list">
                         <div className="desc-row">
                           <dt>Tipe</dt>
-                          <dd>Open Class</dd>
+                          <dd>Seminar</dd>
                         </div>
                         <div className="desc-row">
-                          <dt>Pemateri 1</dt>
-                          <dd>Musdalipa</dd>
-                        </div>
-                        <div className="desc-row">
-                          <dt>Pemateri 2</dt>
-                          <dd>Syahrul Ramadhan</dd>
+                          <dt>Pemateri</dt>
+                          <dd>Amelia </dd>
                         </div>
                         <div className="desc-row">
                           <dt>Moderator</dt>
-                          <dd>Ahmad Fajrul</dd>
+                          <dd>Saudah Al</dd>
                         </div>
                         <div className="desc-row">
                           <dt>Materi</dt>
-                          <dd>REST API Golang</dd>
+                          <dd>Networking</dd>
                         </div>
                         <div className="desc-row">
                           <dt>Tempat</dt>
-                          <dd>IndigoHub Makassar</dd>
+                          <dd>
+                            Algo Coffee & Snack Jl. Mon. Emmy Saelan III (NO.70)
+                          </dd>
                         </div>
                       </dl>
 
-                      <p className="description">
-                        <strong
-                          style={{
-                            display: "block",
-                            fontWeight: "bold",
-                            marginBottom: "10px",
-                          }}
-                        >
-                          Tujuan:
-                        </strong>
-                        Pelatihan ini dirancang agar peserta dapat memahami
-                        dasar-dasar pengembangan backend, khususnya dalam
-                        membuat REST API. Peserta akan mempelajari dasar-dasar
-                        bahasa pemrograman Golang untuk membangun fungsionalitas
-                        di sisi server.
-                        <br />
-                        <br />
-                        Dengan pendekatan yang praktis, peserta diharapkan mampu
-                        membangun dan mengimplementasikan API sederhana
-                        menggunakan Golang untuk mendukung aplikasi web atau
-                        mobile mereka sendiri setelah mengikuti sesi ini.
-                        <br />
-                        <br />
-                        Pada akhirnya, sesi ini akan membekali peserta dengan
-                        keterampilan dasar yang kuat untuk memulai karir sebagai
-                        backend developer. Peserta akan memiliki bekal
-                        pengetahuan yang tidak hanya teoritis, tetapi juga siap
-                        untuk diterapkan dalam proyek pribadi atau profesional
-                        di masa depan.
-                      </p>
+                      <p className="description font-weight-bold">Tujuan:</p>
+                      <ol className="description pl-3">
+                        <li>
+                          Memahami dasar-dasar pengembangan backend, khususnya
+                          dalam membuat REST API.
+                        </li>
+                        <li>
+                          Mempelajari dasar-dasar bahasa pemrograman Golang
+                          untuk membangun fungsionalitas di sisi server.
+                        </li>
+                        <li>
+                          Mampu membangun dan mengimplementasikan API sederhana
+                          menggunakan Golang untuk mendukung aplikasi web atau
+                          mobile.
+                        </li>
+                        <li>
+                          Dibekali keterampilan dasar yang kuat untuk memulai
+                          karir sebagai backend developer, dengan pengetahuan
+                          yang tidak hanya teoritis tetapi juga siap diterapkan
+                          dalam proyek pribadi maupun profesional.
+                        </li>
+                      </ol>
 
                       <button type="button" className="btn btn-outline-default">
                         <i className="ni ni-calendar-grid-58 mr-2" />
-                        <b>Jumat, 17 Oktober 2025</b> 13:00 WITA - Selesai
+                        <b>Jumat, 24 Oktober 2025</b> 13:30 WITA - Selesai
                       </button>
                       <br />
                       <br />
@@ -260,7 +251,7 @@ export default function Formulir() {
                           style={{ cursor: "pointer" }}
                           onClick={openWhatsApp}
                         >
-                          Risky Akbar
+                          Bayin Ramadhan
                         </span>
                       </span>
                     </div>
@@ -272,25 +263,46 @@ export default function Formulir() {
                       role="tabpanel"
                       aria-labelledby="tabs-icons-text-2-tab"
                     >
-                      <h3 className="bold">TATA TERTIB KEGIATAN</h3>
-                      <p className="description">
-                        <b>1.</b> Hadir 5 menit sebelum kegiatan di mulai <br />
-                        <b>2.</b> Mengisi daftar hadir yang telah disediakan
-                        panitia <br />
-                        <b>3.</b> Mengikuti acara pembukaan <br />
-                        <b>4.</b> Menggunakan pakaian yang sopan dan rapih{" "}
-                        <br />
-                        <b>5.</b> Peserta dilarang membawa senjata tajam dan
-                        obat-obatan terlarang
-                        <br />
-                        <b>6.</b> Peserta dilarang menggunakan HP selama materi
-                        berlangsung <br />
-                        <b>7.</b> Menjaga ketenangan dan sopan santun <br />
-                        <b>8.</b> Peserta wajib memperhatikan materi yang
-                        diberikan <br />
-                        <b>9.</b> Menjaga Kebersihan dan membuang sampah pada
-                        tempatnya <br />
-                      </p>
+                      <h3 className="font-weight-bold">TATA TERTIB SEMINAR</h3>
+                      <ol className="description pl-3">
+                        <li>
+                          Mengisi daftar hadir yang telah disediakan panitia.
+                        </li>
+                        <li>Menggunakan pakaian yang sopan dan rapi.</li>
+                        <li>
+                          Peserta berperilaku baik, menjaga ketertiban serta
+                          menjaga akhlaknya.
+                        </li>
+                        <li>
+                          Peserta dilarang membawa rokok, obat-obatan atau
+                          senjata tajam yang dapat membahayakan.
+                        </li>
+                        <li>
+                          Dilarang menggunakan HP selama materi sedang
+                          berlangsung.
+                        </li>
+                        <li>
+                          Peserta dilarang mengotori lingkungan sekitar/membuang
+                          sampah sembarangan.
+                        </li>
+                        <li>
+                          Peserta harus dapat menyimak dan menghargai pemateri
+                          yang sedang menjelaskan.
+                        </li>
+                        <li>
+                          Peserta dilarang untuk pergi dari area seminar,
+                          kecuali jika ingin ke kamar mandi bisa meminta izin
+                          terlebih dahulu.
+                        </li>
+                        <li>
+                          Peserta wajib mengikuti rangkaian acara dari awal
+                          sampai akhir.
+                        </li>
+                        <li>
+                          Peserta wajib mentaati seluruh tata tertib selama
+                          seminar berlangsung.
+                        </li>
+                      </ol>
                     </div>
 
                     {/* TAB BENEFIT */}
